@@ -3,14 +3,126 @@ window.PAINEL = {
   logo: "img/logo-cliente.png",
   gestor: { nome: "Hugo dos Santos", tel: "913 954 729", email: "hugo.santos@iniciativapme.pt" },
   // meses da estratégia, para o gráfico de evolução
+  graficoTitulo: "Contactos pelo Instagram e Google, mês a mês",
   serie: [["2026-10","out"],["2026-11","nov"],["2026-12","dez"],["2027-01","jan"],["2027-02","fev"],["2027-03","mar"],["2027-04","abr"]],
   meses: [
+    {
+      id: "2026-11",
+      nome: "Novembro 2026",
+      anterior: "outubro",
+      nota: "Mês 1 da estratégia · comparado com outubro",
+      atualizado: "04/12/2026",
+      grafico: 320,
+
+      resumo: {
+        destaque: { k: "Interações no Instagram", n: "484", t: "mais 27% do que em outubro",
+          sub: "O Natal em grupo foi o tema que mais puxou: o carrossel sobre marcar o jantar cedo chegou a 1 510 pessoas e entrou um pedido para um grupo de 30." },
+        cartoes: [
+          { k: "Visualizações", n: "42 156", t: "no Instagram", v: "▲ 9%" },
+          { k: "Contactos", n: "320", t: "cliques, chamadas e direções no Instagram e no Google", v: "▼ 23%" },
+          { k: "Novos seguidores", n: "+382", t: "Instagram e Facebook", v: "▼ 20%" },
+          { k: "Investimento", n: "134€", t: "em anúncios", v: "▼ 29%" }
+        ],
+        proximoTitulo: "Em dezembro vamos",
+        proximo: [
+          "Concentrar publicações e um anúncio próprio nos jantares de Natal e de grupo, até 20/12",
+          "Mostrar os anúncios do menu executivo só no Facebook e no Instagram, para levar a visitas ao perfil e mensagens",
+          "Continuar os vídeos com humor sobre grupos, o formato que mais se partilha"
+        ]
+      },
+
+      publicacoes: [
+        { img: "img/post-4.jpg", formato: "Carrossel", titulo: "Este ano marcamos cedo", url: "https://www.instagram.com/p/DfhSJ6qCiMX/",
+          texto: "1 510 pessoas e 25 interações. A conversa que todos os grupos conhecem, na altura certa para marcar o Natal." },
+        { img: "img/post-5.jpg", formato: "Reel", titulo: "Pedem mesa para 6, chegam 16", url: "https://www.instagram.com/reel/DfrlRLigAQk/",
+          texto: "940 pessoas, 28 interações e 5 partilhas. O humor dos grupos é o que mais se partilha." },
+        { img: "img/post-6.jpg", formato: "Fotografia", titulo: "Reunião às 14h, almoço às 13h50", url: "https://www.instagram.com/p/DfzMteXih4T/",
+          texto: "608 pessoas. Falou diretamente com quem almoça perto do trabalho." }
+      ],
+
+      reservas: {
+        resumoPessoas: "30 num grupo de Natal e 3 numa mesa",
+        porDia: [["Seg a qui",1],["Sexta",1],["Sábado",0],["Domingo",0]],
+        notas: [
+          "Desde 10/11, as reservas pelo site passaram a ser feitas no novo sistema de reservas, com calendário e disponibilidade em tempo real. Este separador mostra só os pedidos feitos pelo formulário antigo, de 1 a 9 de novembro.",
+          "Um dos pedidos foi de um grupo de <b>30 pessoas</b> a pedir o menu de Natal, feito a 3/11 para 4/12, um mês antes.",
+          "O outro foi para uma quarta-feira ao jantar, o primeiro pedido pelo site para um dia de semana."
+        ],
+        pedidos: [
+          { feitoISO: "2026-11-03", feito: "03/11", data: "04/12", dia: "sex", hora: "a combinar", pessoas: 30 },
+          { feitoISO: "2026-11-09", feito: "09/11", data: "11/11", dia: "qua", hora: "19h30", pessoas: 3 }
+        ],
+        fonte: "Pedidos feitos pelo formulário do site entre 1 e 9 de novembro. As reservas feitas no novo sistema de reservas e por telefone ficam fora destes números."
+      },
+
+      objetivos: [
+        { nome: "Contactos pelo Instagram", indicador: "cliques no site e chamadas", partida: 91, atual: 108, meta: 150 },
+        { nome: "Seguidores no Instagram", indicador: "total de seguidores", partida: 4181, atual: 4551, meta: 4700 },
+        { nome: "Interações no Instagram", indicador: "gostos, comentários, partilhas e guardados por mês", partida: 556, atual: 484, meta: 900 },
+        { nome: "Visualizações no Instagram", indicador: "por mês", partida: 41000, atual: 42156, meta: 60000 }
+      ],
+      objetivosNota: "Primeiro mês da estratégia. As visualizações já passaram o ponto de partida e as interações estão a recuperar. Os contactos desceram com menos semanas de anúncios do menu, que voltam em dezembro.",
+
+      redes: [
+        { rede: "Instagram", conta: "@badiogoldgondomar", linhas: [
+          ["Visualizações", "42 156", "▲ 9%", null, "outubro: 38 537"],
+          ["Pessoas alcançadas", "10 833", "▼ 9%", "contas diferentes nos últimos 28 dias", "outubro: 11 933"],
+          ["Interações", "484", "▲ 27%", "gostos, comentários, partilhas e guardados", "outubro: 380"],
+          ["Seguidores", "4 551", "▼ 41%", "ganhos no mês", "+137 (out: +233)"],
+          ["Visitas ao perfil", "1 720", "▼ 23%", null, "outubro: 2 244"],
+          ["Cliques no site e chamadas", "108", "▼ 24%", null, "outubro: 143"]
+        ], nota: "Mais de metade das pessoas alcançadas (53%) chegou sem anúncios, contra 24% em outubro. A descida do alcance e dos seguidores acompanha a redução dos anúncios do menu." },
+        { rede: "Facebook", conta: "Badio Gold Gondomar", linhas: [
+          ["Visualizações", "95 848", "▼ 38%", "81% vindas dos anúncios", "outubro: 155 034"],
+          ["Visualizações sem anúncios", "17 817", "▲ 22%", null, "outubro: 14 629"],
+          ["Interações", "3 821", "▼ 3%", null, "outubro: 3 949"],
+          ["Seguidores", "3 356", "= estável", "ganhos no mês", "+245 (out: +243)"],
+          ["Visitas à página", "4 272", "▲ 5%", null, "outubro: 4 082"]
+        ] },
+        { rede: "Google", conta: "Perfil de Empresa", linhas: [
+          ["Visualizações do perfil", "1 806", "▼ 16%", "pesquisa e mapas", "outubro: 2 160"],
+          ["Chamadas", "59", "▼ 24%", null, "outubro: 78"],
+          ["Pedidos de direções", "89", "▼ 36%", null, "outubro: 138"],
+          ["Cliques no site", "64", "▲ 10%", null, "outubro: 58"],
+          ["Novas avaliações", "0", null, null, "outubro: 3"]
+        ], nota: "A descida acompanha o início da época baixa, com menos visitas ao parque." }
+      ],
+
+      anuncios: {
+        cartoes: [
+          { k: "Investimento", n: "134€", t: "pago diretamente à Meta", v: "▼ 29%" },
+          { k: "Pessoas alcançadas", n: "23 789", t: "pela campanha de notoriedade", v: "= estável" },
+          { k: "Visitas ao perfil", n: "2 795", t: "vindas dos anúncios, a 0,02€ cada", v: "▲ 10%" },
+          { k: "Cliques no menu", n: "293", t: "em 2 semanas de menu executivo", v: "▼ 83%" }
+        ],
+        campanhas: [
+          ["Notoriedade", "2 460 visitas", null, "59,64€ · 23 789 pessoas", "0,02€ cada"],
+          ["Menu executivo · 02 a 06/11", "176 cliques", null, "29,93€ · 9 920 pessoas", "0,17€ cada"],
+          ["Menu executivo · 09 a 13/11", "117 cliques", null, "29,88€ · 8 166 pessoas", "0,26€ cada"],
+          ["Menu executivo · teste de 26 a 29/11", "335 visitas", null, "9,98€ · 5 442 pessoas", "0,03€ cada"],
+          ["Menu executivo por WhatsApp · desde 30/11", "24 cliques", null, "4,30€ a 30/11 · 1 634 pessoas", "continua em dezembro"]
+        ],
+        aprendemos: [
+          "O teste de 26 a 29/11, pensado para levar pessoas ao perfil, trouxe 335 visitas a 0,03€ cada, bem mais barato do que os cliques das semanas anteriores.",
+          "A campanha de notoriedade manteve as visitas ao perfil a 0,02€ cada, como em outubro.",
+          "Nas semanas de 2/11 e 9/11, parte dos anúncios voltou a aparecer em aplicações fora do Facebook e do Instagram. Esses cliques não entram nestes números.",
+          "Houve anúncios do menu em 2 semanas, em vez de 4, e isso nota-se no alcance e nos contactos do mês."
+        ],
+        vamos: [
+          "Mostrar os anúncios do menu só no Facebook e no Instagram, com o objetivo de visitas ao perfil ou mensagens por WhatsApp",
+          "Lançar uma campanha própria para jantares de Natal e de grupo, até 20/12",
+          "Impulsionar todos os meses o vídeo com melhor resultado"
+        ],
+        nota: "Valores da conta de anúncios da Meta, só das campanhas do Badio Gold Gondomar."
+      }
+    },
     {
       id: "2026-10",
       nome: "Outubro 2026",
       anterior: "setembro",
       nota: "Mês 0 da estratégia · comparado com setembro",
       atualizado: "12/11/2026",
+      grafico: 417,
 
       resumo: {
         destaque: { k: "Pedidos de mesa pelo site", n: "11", t: "63 pessoas, todas ao jantar",
