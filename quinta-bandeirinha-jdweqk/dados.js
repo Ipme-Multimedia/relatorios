@@ -9,6 +9,138 @@ window.PAINEL = {
   serie: [["2026-10","out"],["2026-11","nov"],["2026-12","dez"],["2027-01","jan"],["2027-02","fev"],["2027-03","mar"],["2027-04","abr"]],
   meses: [
     {
+      id: "2026-11",
+      nome: "Novembro 2026",
+      anterior: "outubro",
+      nota: "Mês 1 de 6 da estratégia · comparado com outubro",
+      atualizado: "04/12/2026",
+      grafico: 115,
+
+      resumo: {
+        destaque: { k: "Pedidos de casamento pelo site", n: "14", t: "mais 40% do que em outubro (10)",
+          sub: "11 chegaram pela página de casamentos dos anúncios e 3 são para 100 ou mais convidados. No total, o site recebeu 31 pedidos de eventos em novembro." },
+        cartoes: [
+          { k: "Interações no Instagram", n: "1 003", t: "outubro: 482 · voltaram os reels", v: "▲ 108%" },
+          { k: "Visualizações no Instagram", n: "43 364", t: "outubro: 35 345", v: "▲ 23%" },
+          { k: "Visualizações no Facebook", n: "72 801", t: "sem anúncios · outubro: 53 463", v: "▲ 36%" },
+          { k: "Contactos pelo digital", n: "115", t: "cliques no site, chamadas e toques em contactos, no Instagram e no Google", v: "▼ 39%" }
+        ],
+        proximoTitulo: "Em dezembro vamos",
+        proximo: [
+          "Publicar 3 reels: a pista de dança (3/12), o Fábio a falar dos casamentos (10/12) e a cozinha (17/12)",
+          "Mostrar mais as pessoas da quinta, o tema que mais resultou em novembro",
+          "Preparar a campanha de visitas de janeiro, com a página de casamentos em destaque no Instagram"
+        ]
+      },
+
+      publicacoes: [
+        { img: "img/post-4.jpg", formato: "Carrossel", titulo: "Quem vos recebe? Uma família.", url: "https://www.instagram.com/p/DgA4RyMCGxs/",
+          texto: "149 interações e 1 286 pessoas no Instagram, 12 241 visualizações no Facebook. As pessoas da casa são o que mais aproxima os noivos." },
+        { img: "img/post-5.jpg", formato: "Carrossel", titulo: "Só têm de aparecer: tudo incluído", url: "https://www.instagram.com/p/DfkjhQQJdQk/",
+          texto: "1 643 pessoas no Instagram, o maior alcance do mês, e 82 interações. Explicar o que está incluído responde à grande dúvida de quem escolhe." },
+        { img: "img/post-6.jpg", formato: "Carrossel", titulo: "Uma cerimónia no jardim", url: "https://www.instagram.com/p/DfptJAICkIp/",
+          texto: "1 211 pessoas no Instagram e 10 058 visualizações no Facebook. Um casamento real com o convite para as datas de 2027." }
+      ],
+
+      reservas: {
+        resumoPessoas: "convidados somados · 60 por casamento, a meio da tabela",
+        porDia: [["Casamentos", 14], ["Passagem de ano", 9], ["Comunhões", 5], ["Batizados", 1], ["Bodas e outros", 2]],
+        notas: [
+          "<b>14 pedidos de casamento</b>, contra 10 em outubro. 11 chegaram pela página de casamentos dos anúncios e 3 são para 100 ou mais convidados.",
+          "A maior parte dos casais pede para 50 a 80 convidados. Os pedidos com data apontam para 2027.",
+          "Chegaram 9 pedidos para a passagem de ano já esgotada. Vamos pôr \"esgotado\" na página, com o convite para 2027.",
+          "5 pedidos para comunhões de 2027: preparamos as comunhões e os batizados da primavera a partir de fevereiro."
+        ],
+        pedidos: [
+          {"feitoISO": "2026-11-01-361", "feito": "01/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 150},
+          {"feitoISO": "2026-11-01-362", "feito": "01/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 50},
+          {"feitoISO": "2026-11-02-363", "feito": "02/11", "dia": "Casamento", "data": "sáb 07/08/27", "hora": "formulário de contacto", "pessoas": 80},
+          {"feitoISO": "2026-11-02-364", "feito": "02/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "reserva do réveillon", "pessoas": 2},
+          {"feitoISO": "2026-11-06-365", "feito": "06/11", "dia": "Comunhão", "data": "sáb 12/06/27", "hora": "janela do site", "pessoas": 40},
+          {"feitoISO": "2026-11-06-366", "feito": "06/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 30},
+          {"feitoISO": "2026-11-06-367", "feito": "06/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 60},
+          {"feitoISO": "2026-11-07-368", "feito": "07/11", "dia": "Outro", "data": "seg 09/11/26", "hora": "formulário de contacto", "pessoas": 6},
+          {"feitoISO": "2026-11-08-369", "feito": "08/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 2},
+          {"feitoISO": "2026-11-08-370", "feito": "08/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 45},
+          {"feitoISO": "2026-11-08-371", "feito": "08/11", "dia": "Comunhão", "data": "qui 27/05/27", "hora": "janela do site", "pessoas": 50},
+          {"feitoISO": "2026-11-09-372", "feito": "09/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 14},
+          {"feitoISO": "2026-11-09-373", "feito": "09/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 18},
+          {"feitoISO": "2026-11-09-374", "feito": "09/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 10},
+          {"feitoISO": "2026-11-10-375", "feito": "10/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "formulário de contacto", "pessoas": 4},
+          {"feitoISO": "2026-11-11-376", "feito": "11/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 9},
+          {"feitoISO": "2026-11-12-377", "feito": "12/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 100},
+          {"feitoISO": "2026-11-12-378", "feito": "12/11", "dia": "Comunhão", "data": "dom 23/05/27", "hora": "janela do site", "pessoas": 40},
+          {"feitoISO": "2026-11-15-379", "feito": "15/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 65},
+          {"feitoISO": "2026-11-15-380", "feito": "15/11", "dia": "Batizado", "data": "sáb 09/01/27", "hora": "janela do site", "pessoas": 30},
+          {"feitoISO": "2026-11-16-381", "feito": "16/11", "dia": "Casamento", "data": "sáb 15/05/27", "hora": "janela do site", "pessoas": 35},
+          {"feitoISO": "2026-11-16-382", "feito": "16/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "janela do site", "pessoas": 13},
+          {"feitoISO": "2026-11-16-383", "feito": "16/11", "dia": "Bodas", "data": "ter 13/07/27", "hora": "formulário de contacto", "pessoas": 50},
+          {"feitoISO": "2026-11-21-384", "feito": "21/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 60},
+          {"feitoISO": "2026-11-22-385", "feito": "22/11", "dia": "Passagem de ano", "data": "qui 31/12/26", "hora": "formulário de contacto", "pessoas": 2},
+          {"feitoISO": "2026-11-23-386", "feito": "23/11", "dia": "Comunhão", "data": "dom 23/05/27", "hora": "janela do site", "pessoas": 40},
+          {"feitoISO": "2026-11-23-387", "feito": "23/11", "dia": "Comunhão", "data": "dom 20/06/27", "hora": "janela do site", "pessoas": 40},
+          {"feitoISO": "2026-11-25-388", "feito": "25/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 80},
+          {"feitoISO": "2026-11-27-391", "feito": "27/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 30},
+          {"feitoISO": "2026-11-28-392", "feito": "28/11", "dia": "Casamento", "data": "qui 07/09/28", "hora": "formulário de contacto", "pessoas": 100},
+          {"feitoISO": "2026-11-29-393", "feito": "29/11", "dia": "Casamento", "data": "data por definir", "hora": "página de casamentos", "pessoas": 50}
+        ],
+        fonte: "Pedidos de eventos feitos nos formulários de quintadabandeirinha.pt (página de casamentos, contacto, janela do site e reserva do réveillon), com os repetidos contados uma vez e o spam retirado. Em cada pedido: tipo de evento, data pretendida, por onde chegou, data do pedido e convidados. Os pedidos por telefone, mensagem ou Facebook ficam fora destes números."
+      },
+
+      objetivos: [
+        { nome: "Seguidores no Instagram", indicador: "total de seguidores", partida: 2113, atual: 2193, meta: 3000 },
+        { nome: "Dar a conhecer a novos casais", indicador: "contas alcançadas no Instagram, em 28 dias", partida: 5600, atual: 5639, meta: 9000 },
+        { nome: "Mais contactos pelo digital", indicador: "cliques no site, chamadas e toques em contactos, no Instagram e no Google, por mês", partida: 162, atual: 115, meta: 240 }
+      ],
+      objetivosNota: "Mês 1 de 6 da estratégia. Os cliques e as chamadas desceram face a outubro, que teve a procura do réveillon, mas os pedidos de casamento pelo site subiram de 10 para 14. Para os casamentos maiores, 7 dos 24 pedidos de casamento de outubro e novembro são para 100 ou mais convidados; confirmamos convosco quantos passaram a casamento marcado. Os casamentos marcados para 2027 (partida: 32, meta: 44) entram com os números da quinta.",
+
+      redes: [
+        { rede: "Instagram", conta: "@quintadabandeirinha", linhas: [
+          ["Visualizações", "43 364", "▲ 23%", null, "outubro: 35 345"],
+          ["Pessoas alcançadas", "5 639", "= estável", "contas diferentes nos últimos 28 dias", "outubro: 5 619"],
+          ["Interações", "1 003", "▲ 108%", "gostos, comentários, partilhas e guardados", "outubro: 482"],
+          ["Seguidores", "2 193", "▼ 43%", "ganhos no mês", "+47 (out: +83)"],
+          ["Visitas ao perfil", "653", "▼ 10%", null, "outubro: 728"],
+          ["Cliques no site, chamadas e direções", "39", "▼ 44%", null, "outubro: 70"]
+        ], nota: "Os 3 reels do mês chegaram em média a 560 pessoas. Em outubro, parte do alcance e dos seguidores veio da campanha do réveillon, que terminou." },
+        { rede: "Facebook", conta: "Quinta da Bandeirinha", linhas: [
+          ["Visualizações", "72 801", "▲ 36%", "sem anúncios", "outubro: 53 463"],
+          ["Interações", "10 814", "▲ 33%", null, "outubro: 8 151"],
+          ["Seguidores", "7 843", "▼ 40%", "ganhos no mês", "+71 (out: +118)"],
+          ["Visitas à página", "7 911", "▲ 23%", null, "outubro: 6 431"]
+        ] },
+        { rede: "Google", conta: "Perfil de Empresa", linhas: [
+          ["Chamadas", "27", "▼ 40%", null, "outubro: 45"],
+          ["Pedidos de direções", "197", "▼ 17%", null, "outubro: 238"],
+          ["Cliques no site", "49", "▼ 34%", null, "outubro: 74"]
+        ], nota: "Menos procura no Google depois do réveillon esgotado, o que é normal nesta altura do ano." }
+      ],
+
+      anuncios: {
+        cartoes: [
+          { k: "Investimento", n: "150,80€", t: "financiado pelo programa Coaching · outubro: 149,95€", v: "= estável" },
+          { k: "Pedidos de casamento", n: "9", t: "pela nova página de casamentos", v: "= estável" },
+          { k: "Custo por pedido", n: "6,67€", t: "outubro: 6,86€", v: "= estável" },
+          { k: "Pessoas alcançadas", n: "41 557", t: "com a campanha dos jantares de Natal", v: null }
+        ],
+        campanhas: [
+          ["Casamentos 2027 · nova página", "9 pedidos", null, "60,07€ · 6 313 pessoas", "6,67€ cada"],
+          ["Jantares de Natal", "875 cliques", null, "90,73€ · 41 557 pessoas", "1 053 interações"]
+        ],
+        aprendemos: [
+          "A campanha de casamentos manteve os 9 pedidos por mês, agora um pouco mais baratos.",
+          "Os jantares de Natal chegaram a muita gente, mas a pessoas e grupos pequenos. A quinta procura grandes grupos de empresas, e o público da campanha não estava totalmente bem direcionado.",
+          "Fica a aprendizagem para o Natal de 2027: começar mais cedo e falar só com empresas e grupos grandes."
+        ],
+        vamos: [
+          "Manter a campanha de casamentos e preparar a campanha de visitas de janeiro",
+          "Mostrar os anúncios só no Instagram e no Facebook, onde estão os cliques de melhor qualidade",
+          "Planear o Natal de 2027 em setembro, com um público de empresas"
+        ],
+        nota: "Valores da conta de anúncios da Meta, só das campanhas da Quinta da Bandeirinha. Até ao final de 2026, o investimento é financiado pelo programa Coaching."
+      }
+    },
+    {
       id: "2026-10",
       nome: "Outubro 2026",
       anterior: "setembro",
