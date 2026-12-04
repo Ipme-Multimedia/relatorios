@@ -10,6 +10,100 @@ window.PAINEL = {
   serie: [["2026-10","out"],["2026-11","nov"],["2026-12","dez"],["2027-01","jan"],["2027-02","fev"],["2027-03","mar"],["2027-04","abr"]],
   meses: [
     {
+      id: "2026-11",
+      nome: "Novembro 2026",
+      anterior: "outubro",
+      nota: "Mês 1 da estratégia · comparado com outubro",
+      atualizado: "04/12/2026",
+      grafico: 50049,
+
+      resumo: {
+        destaque: { k: "Alcance sem anúncios no Instagram", n: "15 368", t: "mais do dobro de outubro",
+          sub: "Em outubro, os anúncios das noites com DJ levaram o Instagram a muita gente nova e terminaram no fim do mês, por isso alguns números baixam. Sem esse empurrão, o Instagram cresceu sozinho, e o reel do manager foi a melhor publicação desde a casa nova." },
+        cartoes: [
+          { k: "Taxa de interação", n: "7,2%", t: "no Instagram (outubro: 1,7%)", v: "▲ 5,5 pontos" },
+          { k: "Novos seguidores", n: "+219", t: "no Instagram, 7 103 no total", v: "= estável" },
+          { k: "Contactos", n: "1 165", t: "direções, cliques no site e chamadas no Google e no Instagram", v: "▼ 16%" },
+          { k: "Avaliações novas no Google", n: "+42", t: "a meta é de 10 por mês", v: null }
+        ],
+        proximoTitulo: "Em dezembro vamos",
+        proximo: [
+          "Anúncios das luzes e dos concertos dos Aliados no Instagram, no Facebook e no Google, a levar para a reserva",
+          "Divulgar a Passagem de Ano, com o menu completo no link do Instagram",
+          "Fazer a recolha de dezembro com foco nas pessoas da casa, nos vinhos e no almoço"
+        ]
+      },
+
+      publicacoes: [
+        { img: "img/nov-post-1.jpg", formato: "Reel", titulo: "O manager apresenta a casa", url: "https://www.instagram.com/reel/DfSebMGFu7J/",
+          texto: "7 862 pessoas e 476 interações, sem anúncios. Partilhado 169 vezes." },
+        { img: "img/nov-post-2.jpg", formato: "Reel", titulo: "Sexta e sábado com DJ", url: "https://www.instagram.com/reel/Df2hlP0jT7x/",
+          texto: "1 294 pessoas e 86 interações. As noites voltam a ser o tema mais partilhado." },
+        { img: "img/nov-post-3.jpg", formato: "Reel", titulo: "A opinião de quem nos visitou", url: "https://www.instagram.com/reel/DgIjIGOjiZ8/",
+          texto: "1 119 pessoas e 56 interações. Uma avaliação real do Google dá confiança." }
+      ],
+
+      objetivos: [
+        { nome: "Visualizações no Instagram", indicador: "por mês", partida: 88000, atual: 50049, meta: 130000 },
+        { nome: "Cliques no link do Instagram", indicador: "caminho para a reserva online", partida: 155, atual: 52, meta: 220 },
+        { nome: "Seguidores no Instagram", indicador: "total de seguidores", partida: 6780, atual: 7103, meta: 7500 },
+        { nome: "Avaliações novas no Google", indicador: "por mês", partida: 0, atual: 42, meta: 10 }
+      ],
+      objetivosNota: "Mês 1 de 6. As visualizações e os cliques no link baixaram porque em outubro havia anúncios a correr no Instagram, e em novembro a campanha de Natal correu sobretudo no Facebook. Em dezembro voltamos a ter anúncios no Instagram, com as luzes e os concertos dos Aliados. As reservas depois das 21h e ao almoço continuam por medir.",
+
+      redes: [
+        { rede: "Instagram", conta: "@badioporto", linhas: [
+          ["Alcance sem anúncios", "15 368", "▲ 122%", "soma diária", "outubro: 6 914"],
+          ["Alcance com anúncios", "1 578", "▼ 98%", "soma diária", "outubro: 73 369"],
+          ["Visualizações", "50 049", "▼ 73%", null, "outubro: 185 179"],
+          ["Interações", "1 222", "▼ 12%", "gostos, comentários, partilhas e guardados", "outubro: 1 392"],
+          ["Taxa de interação", "7,2%", "▲ 5,5 pontos", null, "outubro: 1,7%"],
+          ["Seguidores", "7 103", "= estável", "ganhos no mês", "+219 (out: +222)"],
+          ["Visitas ao perfil", "1 708", "▼ 59%", null, "outubro: 4 209"],
+          ["Toques em contactos", "117", "▼ 41%", "site, chamar e direções", "outubro: 197"]
+        ], nota: "Em outubro, 91% do alcance veio dos anúncios das noites com DJ, que terminaram a 31/10. Sem eles, o alcance das publicações mais do que duplicou." },
+        { rede: "Facebook", conta: "Badio Porto", linhas: [
+          ["Visualizações sem anúncios", "7 005", "▼ 37%", null, "outubro: 11 076"],
+          ["Visualizações com anúncios", "123 674", "▼ 34%", "campanha de Natal", "outubro: 186 337"],
+          ["Interações", "3 204", "▼ 63%", null, "outubro: 8 570"],
+          ["Seguidores", "5 865", "▼ 85%", "ganhos no mês", "+12 (out: +78)"],
+          ["Visitas à página", "671", "▼ 67%", null, "outubro: 2 050"]
+        ], nota: "O Facebook depende mais dos anúncios. Em novembro só correu a campanha de Natal." },
+        { rede: "Google", conta: "Perfil de Empresa", linhas: [
+          ["Vezes que o perfil apareceu", "36 026", "▼ 33%", "pesquisa e mapas", "outubro: 53 871"],
+          ["Pedidos de direções", "542", "▼ 21%", null, "outubro: 684"],
+          ["Chamadas", "93", "= estável", null, "outubro: 94"],
+          ["Cliques no site", "413", "= estável", null, "outubro: 416"],
+          ["Novas avaliações", "+42", "▼ 19%", null, "outubro: 52"]
+        ], nota: "Novembro é época baixa na Baixa do Porto. As chamadas e os cliques no site mantiveram-se." }
+      ],
+
+      anuncios: {
+        cartoes: [
+          { k: "Investimento", n: "299€", t: "Meta e Google, pago diretamente às plataformas", v: "▲ 18%" },
+          { k: "Cliques", n: "2 580", t: "Meta 1 949 e Google 631", v: "▲ 55%" },
+          { k: "Chamadas pelo Google", n: "21", t: "a partir dos anúncios", v: "▲ 50%" },
+          { k: "Custo por clique na Meta", n: "0,05€", t: "outubro: 0,07€", v: null }
+        ],
+        campanhas: [
+          ["Jantares de Natal · Meta", "1 949 cliques", null, "90,52€", "0,05€ cada"],
+          ["Pesquisa Google · onde comer no Porto", "286 cliques", null, "121,69€ · 19 chamadas", "0,43€ cada"],
+          ["Google Máximo desempenho · presença local", "345 cliques", null, "86,83€ · 2 chamadas", "0,25€ cada"]
+        ],
+        aprendemos: [
+          "A campanha de Natal trouxe mais cliques do que as campanhas de outubro, com praticamente o mesmo investimento.",
+          "No Google, a Pesquisa é a campanha que gera chamadas: 19 das 21.",
+          "O clique no Google ficou mais barato: 0,33€, eram 0,40€."
+        ],
+        vamos: [
+          "Anúncios no Instagram e no Facebook para quem vem às luzes e aos concertos dos Aliados, a levar para a reserva",
+          "Pesquisa Google reforçada até ao fim do ano, em português, inglês e espanhol",
+          "Campanha de Natal até 23/12"
+        ],
+        nota: "Valores das contas de anúncios da Meta e do Google, só das campanhas do Badio Porto. Os cliques de sites e aplicações parceiros da Meta ficam fora destes números."
+      }
+    },
+    {
       id: "2026-10",
       nome: "Outubro 2026",
       anterior: "setembro",
